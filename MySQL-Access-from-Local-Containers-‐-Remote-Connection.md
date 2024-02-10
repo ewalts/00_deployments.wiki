@@ -20,7 +20,7 @@ $mysqli = new mysqli("DB_HOST","DB_USER","DB_PASS","DB_NAME");
 
 The MySQL user account must be created allowing connections from the remote address.
 
-Security best practice reduces possible originating connections.  Defining the source of the connection when creating users and granting access is the preferred method.
+Security best practice limits possible originating connections.  Defining the source of the connection when creating users and granting access is the preferred method.
 With static server addressing its a no brainer.
 Application server(10.18.5.23) will be connecting to the remote MySQL server.
 ```
