@@ -30,3 +30,7 @@ sudo systemctl daemon-reload
 sudo systemctl start docker.service
 ```
 Docker should now be accessing and storing containers, volumes, etc, in the new location.
+
+One of my Ansible tasks can get you started.
+
+[tasks - Configure Docker Data](https://github.com/ewalts/aws_wordpress/blob/517adf8b230303291f48b5c11df75bd63079e04b/playbook/tasks/configure_docker.yml)
