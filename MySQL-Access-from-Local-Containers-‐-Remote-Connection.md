@@ -4,10 +4,10 @@ This requires configuring both sides to address the connection as such.
 The PHP mysqli_connect() function must specify the correct DB_HOST address.
 ```
 $MyXs= array(
-'DB_HOST' => 'pac1',
-'DB_USER' => 'eric',
-'DB_PASS' => 'dismypass4MYdb',
-'DB_NAME' => 'oca_ships'
+'DB_HOST' => '10.10.10.10',
+'DB_USER' => 'my_user',
+'DB_PASS' => 'dmydbpassord',
+'DB_NAME' => 'mydata'
 );
 $dbc= new mysqli($MyXs['DB_HOST'], $MyXs['DB_USER'], $MyXs['DB_PASS'], $MyXs['DB_NAME']);
 
