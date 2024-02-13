@@ -5,7 +5,7 @@ The PHP mysqli_connect() function must specify the correct DB_HOST address.
 ```
 $MyXs= array(
 'DB_HOST' => '10.10.10.10',
-'DB_USER' => 'my_user',
+'DB_USER' => 'myUser',
 'DB_PASS' => 'dmydbpassord',
 'DB_NAME' => 'mydata'
 );
